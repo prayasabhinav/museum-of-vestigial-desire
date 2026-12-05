@@ -7,7 +7,7 @@ tags: ["whisper"]
 
 # Now write your story
 
-**By [Satya Gummuluri](https://twitter.com/desigrrl)**
+**By [Satya](https://twitter.com/desigrrl)**
 
 **Terra**
 I went there. There was grey granite and marble in large cuts solid and square, red clinker dark brown stoneware tile façade red terra-cotta sienna stucco classical balconies; composition. Tall windows grey blue painted iron grills on glass, proportion. Lines are vertical, streets are canyons, shadows are deep, voices and eyes seduce. Bread. Hidden courtyards, enclaves of light. It was light pink and dark pink nerium on balconies that nobody uses. Do they only ever use these balconies when no one is watching? Where do they take morning coffee?

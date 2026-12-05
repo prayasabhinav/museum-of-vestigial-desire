@@ -7,7 +7,7 @@ tags: ["bulb"]
 
 # The Explorer Said,
 
-**By [Satya Gummuluri](https://twitter.com/desigrrl)**
+**By [Satya](https://twitter.com/desigrrl)**
 
 "I  started a penance. I forgot why. What exists now, along with the familiarity of the descriptor "Penance", is pieces of practice. Like a severed root the dentist decided not to entirely extract after root canals. Root bit suspended forever in gum, a fossil in pink amber trapped under white cliff walls. A reminder of some kind of pain or pressure or an echo of a memory of the genetics of the teeth of ancestors or something, can't remember, that led to the now. It's like when  I  forgot to be anxious underneath the bright lights. I don't know if  I'm choosing to repress something or if that's just how time works. No it must be how time works, who could possibly choose anything.
 

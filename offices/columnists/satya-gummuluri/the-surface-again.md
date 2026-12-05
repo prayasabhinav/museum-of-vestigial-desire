@@ -7,7 +7,7 @@ tags: ["sand"]
 
 # The Surface. Again.
 
-**By [Satya Gummuluri](https://twitter.com/desigrrl)**
+**By [Satya](https://twitter.com/desigrrl)**
 
 i am a shred.
 fragmented.
