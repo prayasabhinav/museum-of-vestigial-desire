@@ -9,8 +9,6 @@ The function of a museum is to create a fixed content pool with a uniform type o
 
 © 2012-26 All texts by [Prayas Abhinav](https://prayasabhinav.net/)
 
-The texts are licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see LICENSE).
-
 ---
 
 The texts of the Museum of Vestigial Desire, begun in 2012, as published at [museumofvestigialdesire.net](https://museumofvestigialdesire.net). Each page of the site is one file here, in folders that follow the site's addresses; a gallery's introduction is its folder's README. This copy follows the site and is updated from it.
