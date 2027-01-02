@@ -8,6 +8,8 @@ date: 2027-01-02
 
 We use (without consent) because we are used (without consent). This cycle describes everything we do and everything done to us. The people we use go on to use someone as non-consenting as them. When they are not allowed to use one person, the use goes to another: someone beside them, someone at home, or themselves. 
 
+[![Use. If we break out of the cycle, we can possibly use less.](https://museumofvestigialdesire.net/media/use-aa08c41d.webp)](https://museumofvestigialdesire.net/media/use-aa08c41d.webp)
+
 All kinds of use that are agreed upon as being a kind of use are acceptable. This is not limited by the scale or the level of our interaction with the world. But normalised is not agreed upon. In teaching, the use of students is made a no-no while faculty are used in a normalised way. Teachers are expected to be very forgiving of their being put to use without consent and not to perpetuate it further. Their remuneration can surely not be seen as a compensation for being used. 
 
 Why is using (and being used) problematic? By using someone we deny them the ability to do what they might want to do otherwise. In the same way that being used denies us the freedom to do what we would have done otherwise. 
@@ -24,7 +26,7 @@ We can misinterpret the process of being used as a form of being taken.
 
 Being used is a way of being taken in which a very small part of what we are offering is taken. 
 
-So, the concept of being used is actually the ratio of the degree of “what we take from what we are offered” and the degree of “how much is taken from the total of what we are giving”. It is a dependent variable.
+So, the cycle of use is actually the ratio of the degree of “what we take from what we are offered” and the degree of “how much is taken from the total of what we are giving”. It is a dependent variable.
 
 Most of our life is only a  (mathematical) hash of multiple arrays of instances of "being used in an acceptable way." Everyone has a unique hash and that is the beautiful part of life. 
 
